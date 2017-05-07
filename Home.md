@@ -19,7 +19,7 @@ or just another function/method)
 Your code will receive an (multidimensional) array as input.
 
 The triangle from above would be:
-example = [[6],[3,5],[9,7,1],[4,6,8,4]]
+example = [ [6],[3,5],[9,7,1],[4,6,8,4] ]
 
 We are interested in your solution considering:
 1. Correctness;
